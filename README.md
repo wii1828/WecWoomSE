@@ -1,4 +1,4 @@
-![Image]((https://raw.githubusercontent.com/wii1828/RebornRec/refs/heads/main/WecWoom.png))
+![Image](https://raw.githubusercontent.com/wii1828/RebornRec/refs/heads/main/WecWoom.png))
 # Wec Woom SERVER EMULATOR - Localhost Server Software to revive older versions of Rec Room
 ## About Wec Woom SERVER EMULATOR
 Wec Woom SERVER EMULATOR is a locally hosted server for older versions of Rec Room ranging from 2016 to 2021, containing many extra features alongside being able to emulate Rec Room's old servers.
